@@ -1,0 +1,90 @@
+# YouTube字幕最適化・焼き込みシステム - .gitignore
+
+# yt-dlp実行ファイル（ユーザーが各自ダウンロード）
+yt-dlp.exe
+
+# 動画ファイル
+*.mp4
+*.avi
+*.mkv
+*.mov
+*.wmv
+*.flv
+
+# 字幕ファイル（ユーザー生成データ）
+*.srt
+*.vtt
+*.ass
+*.ssa
+
+# 音声ファイル
+*.mp3
+*.wav
+*.aac
+*.m4a
+*.flac
+
+# 作業用フォルダ
+gomi/
+temp/
+tmp/
+work/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 仮想環境
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ユーザー固有の設定（オプション）
+# subtitle_config.json をgitで管理したい場合はコメントアウト
+# subtitle_config.json
+
+# ログファイル
+*.log
+
+# 一時ファイル
+*.tmp
+*.bak
+*.backup
+*.old
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# サンプル・テストデータ（必要に応じてコメント解除）
+# original_*.mp4
+# test_*.mp4
+# sample_*.srt

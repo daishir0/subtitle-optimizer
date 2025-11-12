@@ -1,0 +1,70 @@
+{
+  "_comment": "字幕表示スタイル設定ファイル",
+  "_description": {
+    "margin_v": "画面下からの余白（ピクセル）。小さいほど下に表示（推奨: 20-80）",
+    "font_size": "フォントサイズ（ポイント）。標準は28（推奨: 24-36）",
+    "font_name": "フォント名。Windowsにインストールされているフォント",
+    "primary_colour": "文字色（ABGR形式）。&H00FFFFFF=白、&H0000FFFF=黄色",
+    "back_colour": "背景色（ABGR形式）。&H80000000=半透明黒、&H00000000=透明",
+    "border_style": "縁取りスタイル。1=縁取りのみ、4=背景ボックス",
+    "outline": "縁取りの太さ（ピクセル）。0-5程度",
+    "shadow": "影の有無。0=なし、1=あり"
+  },
+  "styles": {
+    "default": {
+      "name": "デフォルト（YouTube風）",
+      "margin_v": 20,
+      "font_size": 28,
+      "font_name": "Yu Gothic UI",
+      "primary_colour": "&H00FFFFFF",
+      "back_colour": "&H80000000",
+      "border_style": 4,
+      "outline": 1,
+      "shadow": 0
+    },
+    "bottom": {
+      "name": "最下部配置",
+      "margin_v": 20,
+      "font_size": 28,
+      "font_name": "Yu Gothic UI",
+      "primary_colour": "&H00FFFFFF",
+      "back_colour": "&H80000000",
+      "border_style": 4,
+      "outline": 1,
+      "shadow": 0
+    },
+    "middle": {
+      "name": "中間配置",
+      "margin_v": 100,
+      "font_size": 28,
+      "font_name": "Yu Gothic UI",
+      "primary_colour": "&H00FFFFFF",
+      "back_colour": "&H80000000",
+      "border_style": 4,
+      "outline": 1,
+      "shadow": 0
+    },
+    "large": {
+      "name": "大きめフォント",
+      "margin_v": 40,
+      "font_size": 36,
+      "font_name": "Yu Gothic UI",
+      "primary_colour": "&H00FFFFFF",
+      "back_colour": "&H80000000",
+      "border_style": 4,
+      "outline": 2,
+      "shadow": 0
+    },
+    "variety": {
+      "name": "バラエティ風（黄色）",
+      "margin_v": 40,
+      "font_size": 36,
+      "font_name": "Yu Gothic UI",
+      "primary_colour": "&H0000FFFF",
+      "back_colour": "&H00000000",
+      "border_style": 1,
+      "outline": 3,
+      "shadow": 1
+    }
+  }
+}
